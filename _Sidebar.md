@@ -12,7 +12,7 @@
 - 如何发起一次活动
 
 ## 已经开展的活动   
-- 雷府医筑第三届医学交流会
+- 雷府医筑第三届医学交流会：[那份乡情和使命让我们遇见](https://github.com/LFYZCN/share/wiki/ReportMedicineConference3th)
 - 运营部线上迎新仪式
 
 ## 拟开展项目简介：
